@@ -1,0 +1,18 @@
+[Unit]
+Description=Watch a file or directory and start a service on change
+
+# Documentation=https://example.com/documentation
+# After=network.target
+
+[Path]
+PathModified=/tmp/triggerme.txt
+# PathExists=/tmp/triggerme.txt
+# PathExistsGlob=/tmp/*.txt
+# PathChanged=/tmp
+# DirectoryNotEmpty=/tmp/myfolder
+# Unit=my-trigger.service
+# MakeDirectory=yes
+# Recursive=true
+
+[Install]
+WantedBy=multi-user.target

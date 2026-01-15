@@ -1,0 +1,11 @@
+[Unit]
+Description=Custom Group Target
+
+# Documentation=https://example.com/documentation
+# Requires=network.target
+# Wants=myservice.service
+# After=network.target
+
+[Install]
+WantedBy=multi-user.target
+# Also=otherservice.service

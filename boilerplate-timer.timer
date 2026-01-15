@@ -1,0 +1,24 @@
+[Unit]
+Description=Timed execution of the custom script
+
+# Documentation=https://example.com/documentation
+# After=network.target
+
+[Timer]
+OnCalendar=*-*-* 04:30:00
+# OnCalendar=hourly
+# OnCalendar=Mon *-*-* 07:00:00
+# OnCalendar=*-*-01 00:00:00
+# Persistent=true
+# AccuracySec=1min
+# RandomizedDelaySec=10m
+# FixedRandomDelay=true
+# Unit=custom-script.service
+# WakeSystem=true
+# RemainAfterElapse=true
+# OnActiveSec=10min
+# OnBootSec=5min
+# OnStartupSec=2min
+
+[Install]
+WantedBy=timers.target

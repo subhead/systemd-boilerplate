@@ -1,0 +1,29 @@
+[Unit]
+Description=Runs the custom script
+
+# Documentation=https://example.com/documentation
+# After=network.target
+# Wants=another.service
+# Requires=another.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/custom-script.sh
+# User=myuser
+# Group=mygroup
+# WorkingDirectory=/path/to/directory
+# Environment="ENV_VAR=value"
+# EnvironmentFile=/etc/myenv
+# Nice=10
+# IOSchedulingClass=idle
+# CPUSchedulingPolicy=batch
+# Restart=on-failure
+# RestartSec=30
+# StandardOutput=journal
+# StandardError=journal
+# TimeoutStartSec=90
+# SuccessExitStatus=1 2 8 SIGKILL
+# ProtectSystem=full
+# PrivateTmp=true
+# NoNewPrivileges=true
+# ReadOnlyPaths=/important

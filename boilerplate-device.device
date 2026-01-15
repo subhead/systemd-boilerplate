@@ -1,0 +1,13 @@
+[Unit]
+Description=Action on device appearance
+
+# Documentation=https://example.com/documentation
+# After=some-other.device
+
+[Device]
+# DevicePolicy=auto
+# SysFSPath=/sys/class/usb_device/...
+# Tag=myTag
+
+[Install]
+WantedBy=multi-user.target

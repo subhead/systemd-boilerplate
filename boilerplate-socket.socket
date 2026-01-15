@@ -1,0 +1,37 @@
+[Unit]
+Description=Custom Socket Example Socket
+
+# Documentation=https://example.com/documentation
+# After=network.target
+
+[Socket]
+# ListenStream=12345
+# ListenStream=127.0.0.1:12345
+# ListenDatagram=12346
+# ListenFIFO=/run/custom-fifo
+# ListenNetlink=route
+# ListenSpecial=/tmp/custom.sock
+# ListenStream=/run/custom.sock
+# Accept=yes
+# Accept=no
+# Writable=yes
+# Backlog=128
+# ReusePort=yes
+# NoDelay=yes
+# FreeBind=yes
+# BindIPv6Only=yes
+# BindToDevice=eth0
+# SocketUser=myuser
+# SocketGroup=mygroup
+# SocketMode=0660
+# DirectoryMode=0700
+# RemoveOnStop=yes
+# PassCredentials=yes
+# PassSecurity=yes
+# KeepAlive=yes
+# KeepAliveTimeSec=60
+# SmackLabel=label
+# SELinuxContext=system_u:object_r:tmp_t:s0
+
+[Install]
+WantedBy=sockets.target

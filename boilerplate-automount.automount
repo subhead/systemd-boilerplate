@@ -1,0 +1,13 @@
+[Unit]
+Description=Automatic mounting of /data on access
+
+# Documentation=https://example.com/documentation
+# Requires=network.target
+# After=network.target
+
+[Automount]
+Where=/data
+# TimeoutIdleSec=60
+
+[Install]
+WantedBy=multi-user.target

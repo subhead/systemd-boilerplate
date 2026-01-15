@@ -1,0 +1,17 @@
+[Unit]
+Description=Mounts the /data filesystem
+
+# Documentation=https://example.com/documentation
+# Requires=network.target
+# After=network.target
+
+[Mount]
+What=/dev/sdb1
+Where=/data
+Type=ext4
+# Options=defaults,noatime
+# TimeoutSec=30
+# SloppyOptions=true
+
+[Install]
+WantedBy=multi-user.target
